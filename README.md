@@ -42,3 +42,9 @@ tools/check.py cv         # just one
 
 The same runs on GitHub for every push and pull request, and commits changed previews on `main`.
 A template must compile with TeX Live without shell escape, as TeXLoom compiles in the browser.
+
+## Not included
+
+Venues that issue a new author kit every year and don't say it may be passed on (AAAI, IJCAI, ECAI, NeurIPS,
+ICML and the like) are left out, unless their organisers agree to us hosting the kit (and then it needs updating
+each year). Their authors can import the kit's .zip in TeXLoom instead.
