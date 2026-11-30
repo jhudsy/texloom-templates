@@ -1,0 +1,20 @@
+{
+  "name": "ACM journal article",
+  "description": "An article for ACM's journals and transactions in the single-column acmsmall format with acmart: authors and affiliations, abstract, keywords, sections, an equation, a table and ACM references.",
+  "tags": {
+    "kind": [
+      "journal"
+    ],
+    "field": [
+      "computer science"
+    ],
+    "publisher": [
+      "acm"
+    ]
+  },
+  "main": "main.tex",
+  "engine": "pdflatex",
+  "licence": "CC0-1.0",
+  "author": "TeXLoom",
+  "source": "https://ctan.org/pkg/acmart"
+}

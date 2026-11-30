@@ -1,0 +1,20 @@
+{
+  "name": "AMS mathematics article",
+  "description": "A mathematics article with the American Mathematical Society's amsart class: authors with addresses, MSC subject classes, theorem, lemma and definition environments numbered by section, proofs, numbered equations and AMS references.",
+  "tags": {
+    "kind": [
+      "journal"
+    ],
+    "field": [
+      "maths"
+    ],
+    "publisher": [
+      "ams"
+    ]
+  },
+  "main": "main.tex",
+  "engine": "pdflatex",
+  "licence": "CC0-1.0",
+  "author": "TeXLoom",
+  "source": "https://ctan.org/pkg/amscls"
+}

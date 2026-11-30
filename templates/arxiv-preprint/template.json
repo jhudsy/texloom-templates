@@ -1,0 +1,19 @@
+{
+  "name": "arXiv preprint",
+  "description": "A clean single-column article for arXiv and for circulating drafts: A4 margins, theorems, booktabs tables, natbib citations, hyperlinks and clever cross-references. Works for computer science, mathematics and physics alike.",
+  "tags": {
+    "kind": [
+      "preprint"
+    ],
+    "field": [
+      "computer science",
+      "maths",
+      "physics"
+    ]
+  },
+  "main": "main.tex",
+  "engine": "pdflatex",
+  "licence": "CC0-1.0",
+  "author": "TeXLoom",
+  "source": "https://arxiv.org/help/submit_tex"
+}

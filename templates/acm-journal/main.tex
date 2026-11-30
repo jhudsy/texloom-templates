@@ -1,0 +1,70 @@
+\documentclass[acmsmall]{acmart}
+
+%% Rights management: replace with what the conference gives you once the paper is accepted.
+\setcopyright{none}
+\settopmatter{printacmref=false}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+
+\begin{document}
+
+\title{The Title of Your Paper}
+
+\author{First Author}
+\affiliation{%
+  \institution{University}
+  \city{City}
+  \country{Country}}
+\email{first.author@example.org}
+
+\author{Second Author}
+\affiliation{%
+  \institution{University}
+  \city{City}
+  \country{Country}}
+\email{second.author@example.org}
+
+\begin{abstract}
+A short summary of the problem, what you did, and what you found.
+\end{abstract}
+
+\keywords{first keyword, second keyword, third keyword}
+
+\maketitle
+
+\section{Introduction}
+Say what the problem is and why it matters, then what this paper contributes. Cite related
+work like this~\cite{knuth1984}.
+
+\section{Approach}
+Describe what you did.
+\begin{equation}
+  \sum_{i=1}^{n} i = \frac{n(n+1)}{2}
+\end{equation}
+
+\section{Evaluation}
+Show what you found, with tables and figures.
+
+\begin{table}
+  \caption{An example table}
+  \label{tab:example}
+  \begin{tabular}{lr}
+    \toprule
+    Setting & Result \\
+    \midrule
+    A & 1.0 \\
+    B & 2.5 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Conclusions}
+Sum up what the paper showed, and what remains to be done.
+
+\begin{acks}
+Thank those who helped, and the funders.
+\end{acks}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs}
+
+\end{document}

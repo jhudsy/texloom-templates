@@ -1,0 +1,68 @@
+\documentclass[runningheads]{llncs}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{amsmath}
+
+\begin{document}
+
+\title{The Title of Your Paper\thanks{Supported by the funder, if any.}}
+\titlerunning{A Shorter Title}
+
+\author{First Author\inst{1}\orcidID{0000-0000-0000-0000} \and
+Second Author\inst{2}}
+\authorrunning{F. Author and S. Author}
+
+\institute{University, City, Country\\
+\email{first.author@example.org} \and
+Another University, City, Country\\
+\email{second.author@example.org}}
+
+\maketitle
+
+\begin{abstract}
+A short summary of the problem, what you did, and what you found, in 150 to 250 words.
+\keywords{First keyword \and Second keyword \and Third keyword.}
+\end{abstract}
+
+\section{Introduction}
+Say what the problem is and why it matters, then what this paper contributes. Cite related
+work like this~\cite{knuth1984}.
+
+\section{Approach}
+Describe what you did.
+\begin{definition}
+A \emph{widget} is a pair $(A, f)$ where $f \colon A \to A$.
+\end{definition}
+\begin{theorem}
+Every finite widget has a fixed point or a cycle.
+\end{theorem}
+\begin{proof}
+Iterate $f$; since $A$ is finite, some element repeats.
+\end{proof}
+
+\section{Evaluation}
+\begin{table}
+\caption{An example table. Captions go above tables in LNCS.}\label{tab:example}
+\centering
+\begin{tabular}{lr}
+\hline
+Setting & Result \\
+\hline
+A & 1.0 \\
+B & 2.5 \\
+\hline
+\end{tabular}
+\end{table}
+
+\section{Conclusion}
+Sum up what the paper showed, and what remains to be done.
+
+\begin{credits}
+\subsubsection{\ackname} Thank those who helped, and the funders.
+\subsubsection{\discintname} The authors have no competing interests to declare.
+\end{credits}
+
+\bibliographystyle{splncs04}
+\bibliography{refs}
+
+\end{document}

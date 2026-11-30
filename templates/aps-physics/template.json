@@ -1,0 +1,20 @@
+{
+  "name": "Physical Review article (REVTeX)",
+  "description": "A two-column Physical Review Letters article with REVTeX 4.2, used by the APS journals: authors and affiliations, abstract, a Hamiltonian, a ruled table and references. A comment at the top says how to switch to PRA, PRB, PRD and the others, or to a preprint.",
+  "tags": {
+    "kind": [
+      "journal"
+    ],
+    "field": [
+      "physics"
+    ],
+    "publisher": [
+      "aps"
+    ]
+  },
+  "main": "main.tex",
+  "engine": "pdflatex",
+  "licence": "CC0-1.0",
+  "author": "TeXLoom",
+  "source": "https://ctan.org/pkg/revtex"
+}

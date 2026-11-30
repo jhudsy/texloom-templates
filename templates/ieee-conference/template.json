@@ -1,7 +1,17 @@
 {
   "name": "IEEE conference paper",
   "description": "A two-column paper for IEEE conferences with IEEEtran: authors and affiliations, abstract, keywords, sections, an equation, a table and IEEE-style references.",
-  "tags": ["paper", "conference", "ieee", "two-column", "computer science", "engineering"],
+  "tags": {
+    "kind": [
+      "conference"
+    ],
+    "field": [
+      "computer science"
+    ],
+    "publisher": [
+      "ieee"
+    ]
+  },
   "main": "main.tex",
   "engine": "pdflatex",
   "licence": "CC0-1.0",

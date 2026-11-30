@@ -1,0 +1,56 @@
+% For PMLR proceedings (ICML workshops, COLT, AISTATS, ...) use \documentclass[pmlr]{jmlr} and
+% \jmlrvolume / \jmlryear / \jmlrproceedings as the venue's instructions say.
+\documentclass[wcp]{jmlr}
+\usepackage{amsmath}
+
+\jmlrvolume{1}
+\jmlryear{2026}
+\jmlrworkshop{Name of the Workshop or Conference}
+
+\title[Short Title]{The Title of Your Paper}
+
+\author{\Name{First Author} \Email{first.author@example.org}\\
+  \addr University, City, Country
+  \AND
+  \Name{Second Author} \Email{second.author@example.org}\\
+  \addr Another University, City, Country}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+A short summary of the problem, what you did, and what you found.
+\end{abstract}
+\begin{keywords}
+first keyword, second keyword, third keyword
+\end{keywords}
+
+\section{Introduction}
+Say what the problem is and why it matters, then what this paper contributes. Cite related
+work like this~\citep{knuth1984}.
+
+\section{Method}
+We minimise the regularised empirical risk
+\begin{equation}
+  \hat{\theta} = \arg\min_{\theta} \frac{1}{n} \sum_{i=1}^{n} \ell(f_\theta(x_i), y_i) + \lambda \lVert \theta \rVert^2 .
+\end{equation}
+
+\section{Experiments}
+\begin{table}[htbp]
+  \floatconts{tab:example}{\caption{An example table}}{%
+    \begin{tabular}{lr}
+      \bfseries Method & \bfseries Accuracy \\
+      Baseline & 0.81 \\
+      Ours & 0.87
+    \end{tabular}}
+\end{table}
+
+\section{Conclusion}
+Sum up what the paper showed, and what remains to be done.
+
+\acks{Thank those who helped, and the funders.}
+
+\bibliography{refs}
+
+\end{document}

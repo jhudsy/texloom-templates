@@ -1,7 +1,17 @@
 {
   "name": "University of Aberdeen PhD or MPhil thesis",
   "description": "Computing Science's template for PhD and MPhil theses at the University of Aberdeen: title page with the university shield, declaration, abstract, chapters in separate files and a bibliography. For an MPhil, change the class option phd to mphil.",
-  "tags": ["thesis", "phd", "mphil", "aberdeen", "university"],
+  "tags": {
+    "kind": [
+      "thesis"
+    ],
+    "field": [
+      "computer science"
+    ],
+    "university": [
+      "aberdeen"
+    ]
+  },
   "main": "main.tex",
   "engine": "pdflatex",
   "licence": "Unlicense",

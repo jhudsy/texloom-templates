@@ -1,0 +1,79 @@
+\documentclass[journal]{IEEEtran}
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+
+\begin{document}
+
+\title{The Title of Your Paper}
+
+\author{First~Author,~\IEEEmembership{Member,~IEEE,}
+        and~Second~Author%
+\thanks{F. Author is with the Department, University, City, Country (e-mail: first.author@example.org).}%
+\thanks{S. Author is with Another University.}}
+\markboth{Journal Name,~Vol.~1, No.~1, January~2026}{Author \MakeLowercase{\textit{et al.}}: The Title of Your Paper}
+\iffalse
+\IEEEauthorblockA{\textit{Department} \\
+\textit{University}\\
+City, Country \\
+first.author@example.org}
+\and
+\IEEEauthorblockN{Second Author}
+\IEEEauthorblockA{\textit{Department} \\
+\textit{University}\\
+City, Country \\
+second.author@example.org}}
+\fi
+
+\maketitle
+
+\begin{abstract}
+A short summary of the problem, what you did, and what you found, in about 150 to 250 words.
+\end{abstract}
+
+\begin{IEEEkeywords}
+first keyword, second keyword, third keyword
+\end{IEEEkeywords}
+
+\section{Introduction}
+Say what the problem is and why it matters, then what this paper contributes. Cite related
+work like this~\cite{knuth1984}.
+
+\section{Method}
+Describe what you did. Equations are numbered:
+\begin{equation}
+  E = mc^2 .
+  \label{eq:energy}
+\end{equation}
+Refer to them as \eqref{eq:energy}.
+
+\section{Results}
+Show what you found. Tables and figures go in \texttt{table} and \texttt{figure} environments,
+each with a caption and a label.
+
+\begin{table}[htbp]
+\caption{An example table}
+\begin{center}
+\begin{tabular}{|c|c|}
+\hline
+\textbf{Setting} & \textbf{Result} \\
+\hline
+A & 1.0 \\
+B & 2.5 \\
+\hline
+\end{tabular}
+\label{tab:example}
+\end{center}
+\end{table}
+
+\section{Conclusion}
+Sum up what the paper showed, and what remains to be done.
+
+\section*{Acknowledgment}
+Thank those who helped, and the funders.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

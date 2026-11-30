@@ -1,0 +1,20 @@
+{
+  "name": "IEEE Transactions journal article",
+  "description": "A journal article for IEEE Transactions with IEEEtran's journal mode: authors with membership and affiliation footnotes, running heads, abstract, index terms, an equation, a table and IEEE references.",
+  "tags": {
+    "kind": [
+      "journal"
+    ],
+    "field": [
+      "computer science"
+    ],
+    "publisher": [
+      "ieee"
+    ]
+  },
+  "main": "main.tex",
+  "engine": "pdflatex",
+  "licence": "CC0-1.0",
+  "author": "TeXLoom",
+  "source": "https://ctan.org/pkg/ieeetran"
+}

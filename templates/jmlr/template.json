@@ -1,0 +1,21 @@
+{
+  "name": "JMLR or PMLR paper",
+  "description": "The Journal of Machine Learning Research's class, also used for PMLR proceedings: authors and emails, abstract, keywords, an equation, a table and natbib citations. A comment at the top says how to switch to PMLR.",
+  "tags": {
+    "kind": [
+      "conference",
+      "journal"
+    ],
+    "field": [
+      "computer science"
+    ],
+    "publisher": [
+      "jmlr"
+    ]
+  },
+  "main": "main.tex",
+  "engine": "pdflatex",
+  "licence": "CC0-1.0",
+  "author": "TeXLoom",
+  "source": "https://ctan.org/pkg/jmlr"
+}

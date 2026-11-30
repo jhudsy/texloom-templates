@@ -1,0 +1,57 @@
+% Physical Review (APS) with REVTeX 4.2. For another journal change prl to pra, prb, prc, prd, pre,
+% prx, ... ; for a single-column preprint, replace twocolumn with preprint.
+\documentclass[aps,prl,twocolumn,superscriptaddress,showpacs,amsmath,amssymb]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{bm}
+
+\begin{document}
+
+\title{The Title of Your Letter}
+
+\author{First Author}
+\email{first.author@example.org}
+\affiliation{Department of Physics, University, City, Country}
+\author{Second Author}
+\affiliation{Another University, City, Country}
+
+\date{\today}
+
+\begin{abstract}
+A short summary of the result and why it matters, in one paragraph.
+\end{abstract}
+
+\maketitle
+
+\textit{Introduction.}---Say what the question is and why it matters. Cite related work like
+this~\cite{knuth1984}.
+
+\textit{Model.}---Describe the model. The Hamiltonian is
+\begin{equation}
+  H = -J \sum_{\langle i,j \rangle} \bm{S}_i \cdot \bm{S}_j - h \sum_i S_i^z ,
+  \label{eq:hamiltonian}
+\end{equation}
+where $J$ is the exchange coupling.
+
+\textit{Results.}---Show what you found, with figures and tables.
+
+\begin{table}[b]
+\caption{\label{tab:example}An example table.}
+\begin{ruledtabular}
+\begin{tabular}{lcr}
+Sample & $T_c$ (K) & $J$ (meV) \\
+\colrule
+A & 12.1 & 0.8 \\
+B & 15.4 & 1.1 \\
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+
+\textit{Conclusions.}---Sum up what the letter showed.
+
+\begin{acknowledgments}
+Thank those who helped, and the funders.
+\end{acknowledgments}
+
+\bibliography{refs}
+
+\end{document}

@@ -28,6 +28,14 @@ TEMPLATES = ROOT / "templates"
 PREVIEWS = ROOT / "previews"
 
 LICENCES = {"CC0-1.0", "Unlicense", "MIT", "LPPL-1.3c", "CC-BY-4.0"}  # all let anyone copy, change and share
+# A template's tags, by kind: the Templates page offers one filter per kind (Type, Field, Publisher, University),
+# so the page stays tidy however many there are. Each kind's words come from its list here; add to a list when needed.
+TAGS = {
+    "kind": {"conference", "journal", "preprint", "thesis", "poster", "cv", "slides"},   # what it is (one or more)
+    "field": {"computer science", "maths", "physics"},
+    "publisher": {"ieee", "acm", "springer", "elsevier", "aps", "ams", "jmlr"},
+    "university": {"aberdeen"},
+}
 ENGINES = {"pdflatex": "-pdf", "xelatex": "-pdfxe", "lualatex": "-pdflua"}
 MAX_BYTES = 5 * 1024 * 1024
 NOT_IN_PROJECT = {"template.json"}  # (the gallery service leaves these out of the TeXLoom project)
@@ -49,8 +57,16 @@ def problems_of(folder: Path) -> list[str]:
         if not isinstance(meta.get(key), str) or not meta[key].strip():
             out.append(f"template.json needs {key!r} (text)")
     tags = meta.get("tags")
-    if not isinstance(tags, list) or not tags or not all(isinstance(t, str) and t == t.lower().strip() and t for t in tags):
-        out.append("template.json needs 'tags': a list of lowercase words")
+    if not isinstance(tags, dict) or not all(isinstance(v, list) and all(isinstance(x, str) for x in v) for v in tags.values()):
+        out.append('template.json needs "tags": {"kind": [...], "field": [...], "publisher": [...], "university": [...]}')
+    else:
+        if unknown_kinds := sorted(set(tags) - set(TAGS)):
+            out.append(f"tags of an unknown kind: {', '.join(unknown_kinds)} (kinds: {', '.join(TAGS)})")
+        if not tags.get("kind"):
+            out.append('"kind" needs at least one of: ' + ", ".join(sorted(TAGS["kind"])))
+        for k, words in tags.items():
+            if k in TAGS and (bad := [w for w in words if w not in TAGS[k]]):
+                out.append(f"{k} not on its list in tools/check.py: {', '.join(bad)} (the list: {', '.join(sorted(TAGS[k]))})")
     if meta.get("engine") not in ENGINES:
         out.append(f"engine must be one of {', '.join(sorted(ENGINES))}")
     if meta.get("licence") not in LICENCES:

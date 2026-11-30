@@ -1,0 +1,22 @@
+{
+  "name": "Elsevier journal article",
+  "description": "Elsevier's elsarticle class, for its journals in computer science, mathematics, physics and beyond: authors with affiliations, a corresponding author, abstract, keywords and numbered references. A comment shows the two-column final layout.",
+  "tags": {
+    "kind": [
+      "journal"
+    ],
+    "field": [
+      "computer science",
+      "maths",
+      "physics"
+    ],
+    "publisher": [
+      "elsevier"
+    ]
+  },
+  "main": "main.tex",
+  "engine": "pdflatex",
+  "licence": "CC0-1.0",
+  "author": "TeXLoom",
+  "source": "https://ctan.org/pkg/elsarticle"
+}

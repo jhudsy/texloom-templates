@@ -1,0 +1,69 @@
+\documentclass[preprint,12pt]{elsarticle}
+% For the journal's two-column final layout: \documentclass[final,5p,times,twocolumn]{elsarticle}
+\usepackage{amssymb}
+\usepackage{amsmath}
+
+\journal{Name of the Journal}
+
+\begin{document}
+
+\begin{frontmatter}
+
+\title{The Title of Your Article}
+
+\author[inst1]{First Author\corref{cor1}}
+\ead{first.author@example.org}
+\cortext[cor1]{Corresponding author}
+\author[inst2]{Second Author}
+
+\affiliation[inst1]{organization={Department, University},
+            city={City},
+            country={Country}}
+\affiliation[inst2]{organization={Another University},
+            city={City},
+            country={Country}}
+
+\begin{abstract}
+A short summary of the problem, what you did, and what you found.
+\end{abstract}
+
+\begin{keyword}
+first keyword \sep second keyword \sep third keyword
+\end{keyword}
+
+\end{frontmatter}
+
+\section{Introduction}
+Say what the problem is and why it matters, then what this article contributes. Cite related
+work like this~\cite{knuth1984}.
+
+\section{Methods}
+Describe what you did.
+\begin{equation}
+  \nabla \cdot \mathbf{E} = \frac{\rho}{\varepsilon_0}
+\end{equation}
+
+\section{Results}
+\begin{table}[ht]
+\centering
+\caption{An example table}
+\begin{tabular}{lr}
+\hline
+Setting & Result \\
+\hline
+A & 1.0 \\
+B & 2.5 \\
+\hline
+\end{tabular}
+\end{table}
+
+\section{Conclusions}
+Sum up what the article showed, and what remains to be done.
+
+\section*{Acknowledgements}
+Thank those who helped, and the funders.
+
+\bibliographystyle{elsarticle-num}
+\bibliography{refs}
+
+\end{document}

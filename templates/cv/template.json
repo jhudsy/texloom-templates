@@ -1,7 +1,11 @@
 {
   "name": "Academic CV",
   "description": "A clean CV with moderncv: education, experience, publications, skills and interests. Five styles and several colours to choose from at the top of the file.",
-  "tags": ["cv", "resume", "career"],
+  "tags": {
+    "kind": [
+      "cv"
+    ]
+  },
   "main": "main.tex",
   "engine": "pdflatex",
   "licence": "CC0-1.0",

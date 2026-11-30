@@ -1,0 +1,56 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[numbers]{natbib}
+\usepackage[colorlinks,allcolors=blue]{hyperref}
+\usepackage[capitalise]{cleveref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\title{The Title of Your Preprint}
+\author{First Author\thanks{University, City, Country. \texttt{first.author@example.org}}
+  \and Second Author\thanks{Another University, City, Country.}}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A short summary of the problem, what you did, and what you found.
+\end{abstract}
+
+\section{Introduction}
+Say what the problem is and why it matters, then what this paper contributes. Cite related
+work like this~\citep{knuth1984}, and refer to parts of it with \cref{sec:results}.
+
+\section{Method}
+\begin{theorem}\label{thm:main}
+For all real $x$, $e^{ix} = \cos x + i \sin x$.
+\end{theorem}
+
+\section{Results}\label{sec:results}
+\begin{table}[ht]
+  \centering
+  \caption{An example table with booktabs rules.}
+  \begin{tabular}{lr}
+    \toprule
+    Setting & Result \\
+    \midrule
+    A & 1.0 \\
+    B & 2.5 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Conclusion}
+Sum up what the paper showed, and what remains to be done.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\end{document}

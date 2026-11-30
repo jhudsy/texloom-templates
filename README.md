@@ -19,7 +19,7 @@ templates/<id>/          id: lowercase letters, digits and hyphens; it never cha
 {
   "name": "IEEE conference paper",
   "description": "What it is and what's in it, in a sentence or two.",
-  "tags": ["paper", "conference", "ieee"],
+  "tags": {"kind": ["conference"], "field": ["computer science"], "publisher": ["ieee"]},
   "main": "main.tex",
   "engine": "pdflatex",
   "licence": "CC0-1.0",
@@ -28,7 +28,9 @@ templates/<id>/          id: lowercase letters, digits and hyphens; it never cha
 }
 ```
 
-`template.json` itself doesn't go into the project. Templates we write ourselves are CC0; one taken from
+Tags are by kind: `kind` (at least one: conference, journal, preprint, thesis, poster, cv, slides), and optionally
+`field`, `publisher` and `university`, each from its list in `tools/check.py`. The Templates page has a filter for
+each kind. `template.json` itself doesn't go into the project. Templates we write ourselves are CC0; one taken from
 elsewhere keeps its own licence (and `upstream_commit` records which version was taken).
 
 ## Checking

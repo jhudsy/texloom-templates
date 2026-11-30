@@ -1,0 +1,20 @@
+{
+  "name": "Springer LNCS paper",
+  "description": "Springer's Lecture Notes in Computer Science format, used by many computer science conferences and workshops: authors with institutes and ORCIDs, abstract, keywords, a theorem and proof, a table and LNCS references.",
+  "tags": {
+    "kind": [
+      "conference"
+    ],
+    "field": [
+      "computer science"
+    ],
+    "publisher": [
+      "springer"
+    ]
+  },
+  "main": "main.tex",
+  "engine": "pdflatex",
+  "licence": "CC0-1.0",
+  "author": "TeXLoom",
+  "source": "https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines"
+}
