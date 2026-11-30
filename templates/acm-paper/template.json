@@ -1,0 +1,10 @@
+{
+  "name": "ACM conference paper",
+  "description": "A paper in the ACM's two-column sigconf format with acmart: authors and affiliations, abstract, keywords, sections, an equation, a table and ACM references. Change sigconf to acmsmall, acmlarge or manuscript for other ACM formats.",
+  "tags": ["paper", "conference", "acm", "two-column", "computer science"],
+  "main": "main.tex",
+  "engine": "pdflatex",
+  "licence": "CC0-1.0",
+  "author": "TeXLoom",
+  "source": "https://ctan.org/pkg/acmart"
+}

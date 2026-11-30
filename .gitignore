@@ -1,0 +1,7 @@
+*.aux
+*.log
+*.pdf
+!templates/**/*.pdf
+*.fls
+*.fdb_latexmk
+.DS_Store

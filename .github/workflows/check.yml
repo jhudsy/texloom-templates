@@ -1,0 +1,33 @@
+# Checks every template on each push and pull request (tools/check.py: its description, licence and size,
+# and that it compiles with TeX Live without running other programs), and keeps previews/ up to date:
+# on main, changed previews are committed back, for the gallery service on texloom.org to show.
+name: Check templates
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write  # (to commit the previews on main)
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    container: texlive/texlive:latest
+    steps:
+      - name: Python and poppler (for the previews)
+        run: apt-get update -qq && apt-get install -y -qq python3 poppler-utils git >/dev/null
+      - uses: actions/checkout@v4
+      - name: Check and compile every template, render the previews
+        run: python3 tools/check.py
+      - name: Commit changed previews
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git add previews
+          if git diff --cached --quiet; then echo "previews unchanged"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898299+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Previews [skip ci]"
+          git push

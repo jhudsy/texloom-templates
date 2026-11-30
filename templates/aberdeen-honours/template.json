@@ -1,0 +1,11 @@
+{
+  "name": "University of Aberdeen honours or MSc dissertation",
+  "description": "Computing Science's template for honours (BSc) and MSc dissertations at the University of Aberdeen: title page with the university shield, declaration, abstract, chapters in separate files and a bibliography. For an MSc, change the class option bsc to msc.",
+  "tags": ["thesis", "dissertation", "honours", "msc", "aberdeen", "university"],
+  "main": "main.tex",
+  "engine": "pdflatex",
+  "licence": "Unlicense",
+  "author": "Timothy J. Norman, Felipe Meneguzzi",
+  "source": "https://github.com/abdn-honours-projects/abdn-thesis",
+  "upstream_commit": "20182a88e8b1549d90104a9c0f117aaca14f3c1e"
+}

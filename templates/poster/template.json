@@ -1,0 +1,10 @@
+{
+  "name": "Conference poster (A0)",
+  "description": "An A0 portrait poster with tikzposter: title, authors, two columns of blocks, an equation and a figure. Several themes to choose from at the top of the file.",
+  "tags": ["poster", "conference"],
+  "main": "main.tex",
+  "engine": "pdflatex",
+  "licence": "CC0-1.0",
+  "author": "TeXLoom",
+  "source": "https://ctan.org/pkg/tikzposter"
+}
