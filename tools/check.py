@@ -28,8 +28,8 @@ TEMPLATES = ROOT / "templates"
 PREVIEWS = ROOT / "previews"
 
 LICENCES = {"CC0-1.0", "Unlicense", "MIT", "LPPL-1.3c", "CC-BY-4.0"}  # all let anyone copy, change and share
-# A template's tags, by kind: the Templates page offers one filter per kind (Type, Field, Publisher, University),
-# so the page stays tidy however many there are. Each kind's words come from its list here; add to a list when needed.
+# A template's tags, by kind: the Templates page shows them on each card and its search reads them. Each kind's
+# words come from its list here (so the same thing is always called the same); add to a list when needed.
 TAGS = {
     "kind": {"conference", "journal", "preprint", "thesis", "poster", "cv", "slides"},   # what it is (one or more)
     "field": {"computer science", "maths", "physics"},
